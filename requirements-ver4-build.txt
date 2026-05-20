@@ -1,0 +1,5 @@
+mediapipe==0.10.14
+opencv-python==4.10.0.84
+numpy>=1.26,<3
+sounddevice==0.5.5
+pyinstaller>=6.0,<7

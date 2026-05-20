@@ -1,0 +1,27 @@
+{
+  "window_name": "gaonHand - v3 gatcha Step 9-13",
+  "max_num_hands": 2,
+  "show_tracking": true,
+  "pinch_too_close_threshold": 130.0,
+  "pinch_start_threshold": 190.0,
+  "pinch_release_threshold": 210.0,
+  "grab_min_pinch_frames": 2,
+  "hand_missing_drop_frames": 4,
+  "floor_y": 920,
+  "fall_speed": 18,
+  "stable_frames_required": 18,
+  "stable_movement_threshold": 8,
+  "target_image": "characters/gaoni.png",
+  "target": {
+    "x": 120,
+    "y": 260,
+    "width": 220,
+    "height": 220
+  },
+  "success_zone": {
+    "x": 920,
+    "y": 760,
+    "width": 240,
+    "height": 120
+  }
+}

@@ -1,0 +1,36 @@
+.venv/
+__pycache__/
+*.pyc
+.cache/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python caches
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environment
+.env
+.env.*
+
+# Build and packaged output
+build/
+dist/
+*.spec~
+
+# Runtime/debug output
+captures/
+logs/
+*.log
+
+# Media/cache artifacts
+*.mp4
+*.mov
+*.avi

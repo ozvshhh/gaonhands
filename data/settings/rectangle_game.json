@@ -1,0 +1,11 @@
+{
+  "max_num_hands": 6,
+  "cooldown_seconds": 0.6,
+  "show_hand_summaries": true,
+  "target": {
+    "x": 420,
+    "y": 180,
+    "width": 220,
+    "height": 220
+  }
+}

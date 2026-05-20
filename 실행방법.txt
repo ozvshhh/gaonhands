@@ -1,0 +1,178 @@
+gaonHand 최초 실행 방법
+=====================
+
+이 문서는 처음 프로젝트를 받은 상태에서 실행하는 방법을 정리한 파일입니다.
+
+현재 메인 게임 실행 파일:
+
+    scripts/run_ver4_volleyball.py
+
+
+macOS 실행 방법
+---------------
+
+1. 터미널을 열고 프로젝트 폴더로 이동합니다.
+
+    cd /Users/dlgkdms4660/DEV/gaonHand
+
+2. Python 3.11 가상환경을 만듭니다.
+
+    python3.11 -m venv .venv
+
+   만약 python3.11 명령어가 없다면 아래를 먼저 확인합니다.
+
+    python3 --version
+
+   Python 3.11이 설치되어 있다면 아래처럼 만들어도 됩니다.
+
+    python3 -m venv .venv
+
+3. 가상환경을 활성화합니다.
+
+    source .venv/bin/activate
+
+4. pip을 업데이트합니다.
+
+    python -m pip install --upgrade pip
+
+5. 필요한 라이브러리를 설치합니다.
+
+    pip install -r requirements.txt
+
+6. 게임을 실행합니다.
+
+    python scripts/run_ver4_volleyball.py
+
+7. 종료 방법
+
+    게임 창에서 q 또는 ESC 키를 누릅니다.
+
+8. 디버그 HUD 켜기/끄기
+
+    게임 실행 중 d 키를 누릅니다.
+
+
+Windows 실행 방법
+-----------------
+
+1. PowerShell을 열고 프로젝트 폴더로 이동합니다.
+
+   예시:
+
+    cd C:\Users\사용자명\DEV\gaonHand
+
+   실제 프로젝트 위치에 맞게 경로를 바꿔야 합니다.
+
+2. Python 3.11 가상환경을 만듭니다.
+
+    py -3.11 -m venv .venv
+
+   만약 위 명령어가 안 되면 아래를 확인합니다.
+
+    py --version
+    python --version
+
+   Python 3.11이 기본 Python이면 아래처럼 만들어도 됩니다.
+
+    python -m venv .venv
+
+3. 가상환경을 활성화합니다.
+
+    .\.venv\Scripts\activate
+
+4. pip을 업데이트합니다.
+
+    python -m pip install --upgrade pip
+
+5. 필요한 라이브러리를 설치합니다.
+
+    pip install -r requirements.txt
+
+6. 게임을 실행합니다.
+
+    python scripts\run_ver4_volleyball.py
+
+7. 종료 방법
+
+    게임 창에서 q 또는 ESC 키를 누릅니다.
+
+8. 디버그 HUD 켜기/끄기
+
+    게임 실행 중 d 키를 누릅니다.
+
+
+카메라 권한 확인
+---------------
+
+이 프로젝트는 웹캠을 사용합니다.
+
+macOS:
+
+    시스템 설정 > 개인정보 보호 및 보안 > 카메라
+
+터미널 또는 사용 중인 IDE가 카메라 접근 권한을 가지고 있어야 합니다.
+
+Windows:
+
+    설정 > 개인정보 및 보안 > 카메라
+
+카메라 접근 권한이 켜져 있어야 합니다.
+
+
+자주 생기는 문제
+---------------
+
+1. 가상환경 활성화가 안 되는 경우
+
+macOS:
+
+    source .venv/bin/activate
+
+Windows:
+
+    .\.venv\Scripts\activate
+
+2. Windows PowerShell에서 스크립트 실행 정책 오류가 나는 경우
+
+아래 명령어를 PowerShell에서 실행한 뒤 다시 가상환경을 활성화합니다.
+
+    Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+3. 카메라가 안 켜지는 경우
+
+다른 앱에서 카메라를 사용 중인지 확인합니다.
+
+예:
+
+    Zoom
+    Teams
+    OBS
+    브라우저 화상회의
+
+4. 라이브러리 설치가 실패하는 경우
+
+pip을 먼저 업데이트합니다.
+
+    python -m pip install --upgrade pip
+
+그 다음 다시 설치합니다.
+
+    pip install -r requirements.txt
+
+
+다음 실행부터
+-------------
+
+이미 가상환경과 라이브러리 설치가 끝났다면 다음부터는 아래만 실행하면 됩니다.
+
+macOS:
+
+    cd /Users/dlgkdms4660/DEV/gaonHand
+    source .venv/bin/activate
+    python scripts/run_ver4_volleyball.py
+
+Windows:
+
+    cd C:\Users\사용자명\DEV\gaonHand
+    .\.venv\Scripts\activate
+    python scripts\run_ver4_volleyball.py

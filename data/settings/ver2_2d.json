@@ -1,0 +1,13 @@
+{
+  "window_name": "gaonHand - ver2 2D Phase A",
+  "max_num_hands": 2,
+  "cooldown_seconds": 0.5,
+  "show_hand_summaries": false,
+  "target_image": "characters/gaoni.png",
+  "target": {
+    "x": 420,
+    "y": 180,
+    "width": 240,
+    "height": 240
+  }
+}
