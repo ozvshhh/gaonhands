@@ -1,29 +1,53 @@
-.venv/
-__pycache__/
-*.pyc
-.cache/
-
 # OS/editor files
 .DS_Store
 Thumbs.db
 .idea/
 .vscode/
+tempCodeRunnerFile.py
 
 # Python caches
-*.pyo
-*.pyd
+__pycache__/
+*.py[codz]
+*$py.class
+*.so
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+.cache/
 
-# Local environment
+# Virtual environments and local env
 .env
 .env.*
+.envrc
+.venv/
+venv/
+env/
+ENV/
+__pypackages__/
 
-# Build and packaged output
+# Distribution / packaging
 build/
 dist/
-*.spec~
+downloads/
+eggs/
+.eggs/
+*.egg-info/
+wheels/
+*.egg
+MANIFEST
+*.manifest
+*.spec
+!build_ver4.spec
+
+# Test / coverage output
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+cover/
 
 # Runtime/debug output
 captures/
@@ -34,3 +58,8 @@ logs/
 *.mp4
 *.mov
 *.avi
+
+# Local database / app artifacts
+db.sqlite3
+db.sqlite3-journal
+local_settings.py
